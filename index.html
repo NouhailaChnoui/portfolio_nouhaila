@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nouhaila Chnoui — Freelance Full-Stack Developer based in Morocco. I build web applications, REST APIs and e-commerce platforms with Django, Laravel, React and more." />
+  <meta name="keywords" content="Nouhaila Chnoui, Freelance Full-Stack Developer, Web Developer Morocco, Django, Laravel, React, PHP, Python, hire developer" />
+  <meta name="author" content="Nouhaila Chnoui" />
+  <meta property="og:title" content="Nouhaila Chnoui — Freelance Full-Stack Developer" />
+  <meta property="og:description" content="Freelance Full-Stack Developer building scalable, modern web applications. Available for remote & local projects." />
+  <meta property="og:type" content="website" />
+  <title>Nouhaila Chnoui — Freelance Full-Stack Developer</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════════════ -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <!-- Logo / Brand -->
+      <a class="navbar-brand" href="#hero">
+        <span class="brand-bracket">&lt;</span>NC<span class="brand-bracket">/&gt;</span>
+      </a>
+
+      <!-- Mobile toggle -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="nav-toggler-icon"><i class="bi bi-list"></i></span>
+      </button>
+
+      <!-- Nav links -->
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-outline-accent btn-sm" href="#contact">
+              <i class="bi bi-lightning-charge me-1"></i>Hire Me
+            </a>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <!-- Dark/Light mode toggle -->
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+              <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════════════ -->
+  <section id="hero" class="hero-section d-flex align-items-center">
+    <!-- Animated background grid -->
+    <div class="hero-grid" aria-hidden="true"></div>
+    <!-- Floating orbs -->
+    <div class="orb orb-1" aria-hidden="true"></div>
+    <div class="orb orb-2" aria-hidden="true"></div>
+
+    <div class="container position-relative">
+      <div class="row align-items-center">
+        <div class="col-lg-7 hero-content">
+          <!-- Terminal label -->
+          <div class="terminal-label mb-3">
+            <span class="terminal-dot dot-red"></span>
+            <span class="terminal-dot dot-yellow"></span>
+            <span class="terminal-dot dot-green"></span>
+            <span class="terminal-path ms-2">~/nouhaila-chnoui $</span>
+          </div>
+          <!-- Greeting -->
+          <p class="hero-greeting">Hello, world! I'm</p>
+          <!-- Name with typed effect -->
+          <h1 class="hero-name">Nouhaila <span class="accent-text">Chnoui</span></h1>
+          <!-- Animated role -->
+          <div class="hero-role-wrap mb-4">
+            <span class="hero-role-prefix">I build </span>
+            <span class="hero-role-typed" id="typedRole"></span>
+            <span class="cursor-blink">|</span>
+          </div>
+          <p class="hero-desc">
+            Freelance Full-Stack Developer based in Casablanca, delivering scalable web applications,
+            REST APIs, and e-commerce platforms — on time, on budget, and built to last.
+          </p>
+          <!-- CTA buttons -->
+          <div class="hero-ctas d-flex flex-wrap gap-3 mt-4">
+            <a href="#contact" class="btn btn-primary-accent">
+              <i class="bi bi-lightning-charge me-2"></i>Start a Project
+            </a>
+            <a href="#projects" class="btn btn-glass">
+              <i class="bi bi-grid-3x3-gap me-2"></i>View My Work
+            </a>
+          </div>
+          <!-- Social links -->
+          <div class="hero-socials d-flex gap-3 mt-5">
+            <a href="https://github.com/NouhailaChnoui" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+              <i class="bi bi-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/nouhaila-chnoui-7aaaa72b5/" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="mailto:nouhailachnoui@gmail.com" class="social-icon" aria-label="Email">
+              <i class="bi bi-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero avatar / code card -->
+        <div class="col-lg-5 d-none d-lg-flex justify-content-center hero-visual-col">
+          <div class="hero-code-card glass-card">
+            <div class="code-card-header">
+              <span class="cc-dot"></span><span class="cc-dot"></span><span class="cc-dot"></span>
+              <span class="cc-title ms-2">developer.py</span>
+            </div>
+            <pre class="code-card-body"><code><span class="c-keyword">class</span> <span class="c-class">Developer</span>:
+    name    <span class="c-op">=</span> <span class="c-str">"Nouhaila Chnoui"</span>
+    role    <span class="c-op">=</span> <span class="c-str">"Full-Stack Dev"</span>
+    located <span class="c-op">=</span> <span class="c-str">"Casablanca 🇲🇦"</span>
+
+    stack <span class="c-op">=</span> [
+        <span class="c-str">"Django"</span>, <span class="c-str">"Laravel"</span>,
+        <span class="c-str">"React"</span>, <span class="c-str">"Symfony"</span>,
+        <span class="c-str">"MySQL"</span>, <span class="c-str">"REST APIs"</span>,
+    ]
+
+    <span class="c-keyword">def</span> <span class="c-fn">build</span>(self, idea):
+        <span class="c-keyword">return</span> <span class="c-str">f"🚀 {idea} → Production"</span>
+
+<span class="c-comment"># Available for freelance 🌍</span>
+<span class="c-comment"># Remote &amp; local projects ✅</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    </a>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════════════════ -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <span class="section-eyebrow">Get to know me</span>
+        <h2 class="section-title">About <span class="accent-text">Me</span></h2>
+      </div>
+
+      <div class="row align-items-center g-5">
+        <!-- Avatar column -->
+        <div class="col-lg-4 text-center">
+          <div class="about-avatar-wrap">
+            <div class="about-avatar-ring">
+              <div class="about-avatar-inner">
+                <span class="avatar-initials">NC</span>
+              </div>
+            </div>
+            <!-- Status badge -->
+            <div class="about-status-badge">
+              <span class="status-dot pulse"></span>
+              <span>Available for Freelance</span>
+            </div>
+          </div>
+
+          <!-- Quick info -->
+          <div class="about-info-pills mt-4 d-flex flex-column gap-2">
+            <div class="info-pill"><i class="bi bi-geo-alt me-2 accent-text"></i>Casablanca, Morocco</div>
+            <div class="info-pill"><i class="bi bi-globe2 me-2 accent-text"></i>Remote &amp; On-site</div>
+            <div class="info-pill"><i class="bi bi-check-circle me-2 accent-text"></i>Available Now</div>
+            <div class="info-pill"><i class="bi bi-translate me-2 accent-text"></i>Arabic · French · English</div>
+          </div>
+        </div>
+
+        <!-- Bio column -->
+        <div class="col-lg-8">
+          <h3 class="about-lead-title">I turn your idea into a working product — fast and clean.</h3>
+          <p class="about-text">
+            I'm a <strong>Full-Stack Developer</strong> based in Casablanca with hands-on experience building real-world
+            web applications from scratch. I work with clients to deliver complete solutions: from database design
+            and API architecture to polished, responsive front-ends.
+          </p>
+          <p class="about-text">
+            I've shipped projects across e-commerce, healthcare, emergency services, and enterprise tools — using
+            <strong>Laravel, Django, React, Symfony</strong> and more. Every project is built with clean code,
+            clear communication, and zero compromises on quality.
+          </p>
+          <p class="about-text">
+            Whether you need a full web app, a REST API, a dashboard, or a custom feature added to your existing
+            project — I can handle it. <strong>Let's build something together.</strong>
+          </p>
+
+          <!-- Stats row -->
+          <div class="row g-3 mt-3">
+            <div class="col-4">
+              <div class="stat-card text-center">
+                <span class="stat-number">8+</span>
+                <span class="stat-label">Projects</span>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="stat-card text-center">
+                <span class="stat-number">3+</span>
+                <span class="stat-label">Clients</span>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="stat-card text-center">
+                <span class="stat-number">6+</span>
+                <span class="stat-label">Certifications</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       SKILLS
+  ═══════════════════════════════════════════════════ -->
+  <section id="skills" class="section-padding section-alt">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <span class="section-eyebrow">What I work with</span>
+        <h2 class="section-title">Technical <span class="accent-text">Skills</span></h2>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Category: Languages -->
+        <div class="col-md-6 col-lg-3">
+          <div class="skill-category glass-card h-100">
+            <div class="skill-cat-icon"><i class="bi bi-code-slash"></i></div>
+            <h4 class="skill-cat-title">Languages</h4>
+            <div class="skill-pills">
+              <span class="skill-pill">HTML5</span>
+              <span class="skill-pill">CSS3</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">TypeScript</span>
+              <span class="skill-pill">PHP</span>
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">Java</span>
+              <span class="skill-pill">C++</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Frameworks -->
+        <div class="col-md-6 col-lg-3">
+          <div class="skill-category glass-card h-100">
+            <div class="skill-cat-icon"><i class="bi bi-layers"></i></div>
+            <h4 class="skill-cat-title">Frameworks</h4>
+            <div class="skill-pills">
+              <span class="skill-pill highlight">Laravel</span>
+              <span class="skill-pill highlight">Django</span>
+              <span class="skill-pill highlight">React</span>
+              <span class="skill-pill">Symfony</span>
+              <span class="skill-pill">Django REST</span>
+              <span class="skill-pill">Bootstrap 5</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Databases & Tools -->
+        <div class="col-md-6 col-lg-3">
+          <div class="skill-category glass-card h-100">
+            <div class="skill-cat-icon"><i class="bi bi-database"></i></div>
+            <h4 class="skill-cat-title">Databases</h4>
+            <div class="skill-pills">
+              <span class="skill-pill">MySQL</span>
+              <span class="skill-pill">SQLite</span>
+              <span class="skill-pill">MongoDB</span>
+              <span class="skill-pill">Oracle</span>
+              <span class="skill-pill">NoSQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: DevTools -->
+        <div class="col-md-6 col-lg-3">
+          <div class="skill-category glass-card h-100">
+            <div class="skill-cat-icon"><i class="bi bi-tools"></i></div>
+            <h4 class="skill-cat-title">Tools & Ops</h4>
+            <div class="skill-pills">
+              <span class="skill-pill">Git & GitHub</span>
+              <span class="skill-pill">REST API</span>
+              <span class="skill-pill">JWT</span>
+              <span class="skill-pill">Postman</span>
+              <span class="skill-pill">VS Code</span>
+              <span class="skill-pill">Apache</span>
+              <span class="skill-pill">WordPress</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Proficiency bars -->
+      <div class="row mt-5 g-4">
+        <div class="col-12">
+          <h4 class="skill-bars-title text-center mb-4">Core Proficiency</h4>
+        </div>
+        <div class="col-md-6">
+          <div class="skill-bar-item">
+            <div class="sb-label"><span>Laravel / PHP</span><span>90%</span></div>
+            <div class="sb-track"><div class="sb-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="sb-label"><span>Python / Django</span><span>85%</span></div>
+            <div class="sb-track"><div class="sb-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="sb-label"><span>JavaScript / TypeScript</span><span>80%</span></div>
+            <div class="sb-track"><div class="sb-fill" data-width="80"></div></div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="skill-bar-item">
+            <div class="sb-label"><span>React</span><span>75%</span></div>
+            <div class="sb-track"><div class="sb-fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="sb-label"><span>MySQL / Database Design</span><span>85%</span></div>
+            <div class="sb-track"><div class="sb-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="sb-label"><span>REST API Architecture</span><span>80%</span></div>
+            <div class="sb-track"><div class="sb-fill" data-width="80"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       PROJECTS
+  ═══════════════════════════════════════════════════ -->
+  <section id="projects" class="section-padding">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <span class="section-eyebrow">What I've shipped</span>
+        <h2 class="section-title">Featured <span class="accent-text">Projects</span></h2>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Project 1: IT Ticketing -->
+        <div class="col-lg-6">
+          <article class="project-card glass-card h-100">
+            <div class="project-card-header">
+              <div class="project-icon"><i class="bi bi-ticket-detailed"></i></div>
+              <div class="project-number">01</div>
+            </div>
+            <h3 class="project-title">IT Ticketing System</h3>
+            <p class="project-desc">
+              Enterprise-grade incident management platform with three distinct roles — Admin, Technician, and Employee.
+              Features a full Kanban dashboard, ticket prioritisation (critical / major / minor), JWT-secured REST API,
+              real-time notifications, and a complete action history log.
+            </p>
+            <div class="project-tech d-flex flex-wrap gap-2 mt-auto">
+              <span class="tech-badge">Django REST</span>
+              <span class="tech-badge">TypeScript</span>
+              <span class="tech-badge">JWT</span>
+              <span class="tech-badge">MySQL</span>
+            </div>
+            <div class="project-links mt-3 d-flex gap-3">
+              <a href="https://github.com/NouhailaChnoui/ticket_system" target="_blank" rel="noopener" class="project-link">
+                <i class="bi bi-github me-1"></i>Source Code
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Project 2: Allo Ambulance -->
+        <div class="col-lg-6">
+          <article class="project-card glass-card h-100 featured">
+            <div class="project-card-header">
+              <div class="project-icon"><i class="bi bi-hospital"></i></div>
+              <div class="project-number">02</div>
+            </div>
+            <span class="project-featured-badge">Featured</span>
+            <h3 class="project-title">Allo Ambulance</h3>
+            <p class="project-desc">
+              Dual-interface emergency service platform connecting clients with ambulance companies.
+              Clients submit emergency requests with GPS location; companies manage their fleet, drivers, and
+              orders through a secured admin panel. Built for real-world deployment with full authentication.
+            </p>
+            <div class="project-tech d-flex flex-wrap gap-2 mt-auto">
+              <span class="tech-badge">Symfony</span>
+              <span class="tech-badge">PHP</span>
+              <span class="tech-badge">MySQL</span>
+              <span class="tech-badge">JavaScript</span>
+            </div>
+            <div class="project-links mt-3 d-flex gap-3">
+              <a href="https://github.com/NouhailaChnoui/allo_ambulance" target="_blank" rel="noopener" class="project-link">
+                <i class="bi bi-github me-1"></i>Source Code
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Project 3: TheaterWardrobe -->
+        <div class="col-lg-4">
+          <article class="project-card glass-card h-100">
+            <div class="project-card-header">
+              <div class="project-icon"><i class="bi bi-bag"></i></div>
+              <div class="project-number">03</div>
+            </div>
+            <h3 class="project-title">TheaterWardrobe</h3>
+            <p class="project-desc">
+              Costume inventory management for theatre troupes. Tracks loans and returns per actor,
+              schedules fittings and performances, and provides an admin dashboard for full oversight.
+            </p>
+            <div class="project-tech d-flex flex-wrap gap-2 mt-auto">
+              <span class="tech-badge">Django</span>
+              <span class="tech-badge">Bootstrap</span>
+              <span class="tech-badge">MySQL</span>
+            </div>
+            <div class="project-links mt-3">
+              <a href="https://github.com/NouhailaChnoui/theaterwardrobe" target="_blank" rel="noopener" class="project-link">
+                <i class="bi bi-github me-1"></i>Source Code
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Project 4: Hospital Management -->
+        <div class="col-lg-4">
+          <article class="project-card glass-card h-100">
+            <div class="project-card-header">
+              <div class="project-icon"><i class="bi bi-heart-pulse"></i></div>
+              <div class="project-number">04</div>
+            </div>
+            <h3 class="project-title">Hospital Management App</h3>
+            <p class="project-desc">
+              Patient record system with a graphical interface built in Streamlit. OOP architecture
+              for clean, maintainable code. Add, update, search and delete patient records.
+            </p>
+            <div class="project-tech d-flex flex-wrap gap-2 mt-auto">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">Streamlit</span>
+              <span class="tech-badge">OOP</span>
+            </div>
+            <div class="project-links mt-3">
+              <a href="https://github.com/NouhailaChnoui/POO" target="_blank" rel="noopener" class="project-link">
+                <i class="bi bi-github me-1"></i>Source Code
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Project 5: E-Commerce -->
+        <div class="col-lg-4">
+          <article class="project-card glass-card h-100">
+            <div class="project-card-header">
+              <div class="project-icon"><i class="bi bi-cart3"></i></div>
+              <div class="project-number">05</div>
+            </div>
+            <h3 class="project-title">Electronics E-Commerce</h3>
+            <p class="project-desc">
+              Full-featured online store built with Laravel MVC. Product categories, pricing and promotions,
+              role-based authentication, cart, orders, search, and advanced filters.
+            </p>
+            <div class="project-tech d-flex flex-wrap gap-2 mt-auto">
+              <span class="tech-badge">Laravel</span>
+              <span class="tech-badge">Blade</span>
+              <span class="tech-badge">Bootstrap</span>
+              <span class="tech-badge">MySQL</span>
+            </div>
+            <div class="project-links mt-3">
+              <a href="https://github.com/NouhailaChnoui" target="_blank" rel="noopener" class="project-link">
+                <i class="bi bi-github me-1"></i>Source Code
+              </a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+
+      <!-- GitHub CTA -->
+      <div class="text-center mt-5">
+        <a href="https://github.com/NouhailaChnoui" target="_blank" rel="noopener" class="btn btn-glass">
+          <i class="bi bi-github me-2"></i>See All Projects on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       EXPERIENCE
+  ═══════════════════════════════════════════════════ -->
+  <section id="experience" class="section-padding section-alt">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <span class="section-eyebrow">Professional background</span>
+        <h2 class="section-title">Experience &amp; <span class="accent-text">Track Record</span></h2>
+      </div>
+
+      <div class="timeline">
+
+        <!-- Experience: AMR Tech -->
+        <div class="timeline-item reveal-item">
+          <div class="timeline-marker exp-marker"><i class="bi bi-briefcase"></i></div>
+          <div class="timeline-content glass-card">
+            <div class="tl-header d-flex justify-content-between align-items-start flex-wrap gap-2">
+              <div>
+                <span class="tl-type-badge exp-badge">Internship</span>
+                <h4 class="tl-title">Full-Stack Developer (Laravel)</h4>
+                <p class="tl-org"><i class="bi bi-building me-1"></i>AMR Tech Solution — Casablanca</p>
+              </div>
+              <span class="tl-date"><i class="bi bi-calendar3 me-1"></i>May 2025 · 1 month</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Architected a full e-commerce platform from scratch using <strong>Laravel MVC</strong></li>
+              <li>Implemented product management (categories, pricing, promotions) and a role-based auth system</li>
+              <li>Integrated cart, order management, advanced search & filters with MySQL</li>
+              <li>Built responsive interfaces with Blade templates, Bootstrap & HTML/CSS</li>
+              <li>Delivered comprehensive technical documentation autonomously</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Experience: ISWY -->
+        <div class="timeline-item reveal-item">
+          <div class="timeline-marker exp-marker"><i class="bi bi-bar-chart"></i></div>
+          <div class="timeline-content glass-card">
+            <div class="tl-header d-flex justify-content-between align-items-start flex-wrap gap-2">
+              <div>
+                <span class="tl-type-badge exp-badge">Internship</span>
+                <h4 class="tl-title">Data Analysis &amp; Machine Learning</h4>
+                <p class="tl-org"><i class="bi bi-building me-1"></i>ISWY — Casablanca</p>
+              </div>
+              <span class="tl-date"><i class="bi bi-calendar3 me-1"></i>Dec 2024 – Jan 2025</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Processed and optimised real-world datasets using <strong>Python</strong> (Pandas, NumPy)</li>
+              <li>Developed Machine Learning models for predictive analytics</li>
+              <li>Tuned algorithms to improve accuracy and performance metrics</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Education: EMSI -->
+        <div class="timeline-item reveal-item">
+          <div class="timeline-marker edu-marker"><i class="bi bi-mortarboard"></i></div>
+          <div class="timeline-content glass-card">
+            <div class="tl-header d-flex justify-content-between align-items-start flex-wrap gap-2">
+              <div>
+                <span class="tl-type-badge edu-badge">Education</span>
+                <h4 class="tl-title">Cycle Ingénieur — Informatique &amp; Réseaux</h4>
+                <p class="tl-org"><i class="bi bi-building me-1"></i>EMSI Casablanca</p>
+              </div>
+              <span class="tl-date"><i class="bi bi-calendar3 me-1"></i>Oct 2025 – Present</span>
+            </div>
+            <p class="tl-desc">Direct-access engineering cycle following a two-year advanced diploma. Focusing on software architecture, networking, and systems engineering.</p>
+          </div>
+        </div>
+
+        <!-- Education: OFPPT -->
+        <div class="timeline-item reveal-item">
+          <div class="timeline-marker edu-marker"><i class="bi bi-mortarboard"></i></div>
+          <div class="timeline-content glass-card">
+            <div class="tl-header d-flex justify-content-between align-items-start flex-wrap gap-2">
+              <div>
+                <span class="tl-type-badge edu-badge">Education</span>
+                <h4 class="tl-title">Technicien Spécialisé — Développement Digital</h4>
+                <p class="tl-org"><i class="bi bi-building me-1"></i>OFPPT CFPMS — Casablanca</p>
+              </div>
+              <span class="tl-date"><i class="bi bi-calendar3 me-1"></i>Sep 2023 – Jul 2025</span>
+            </div>
+            <p class="tl-desc">Intensive two-year programme covering full-stack web development, databases, software engineering, and professional practise.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       CERTIFICATIONS
+  ═══════════════════════════════════════════════════ -->
+  <section id="certifications" class="section-padding">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <span class="section-eyebrow">Credentials</span>
+        <h2 class="section-title">Certifi<span class="accent-text">cations</span></h2>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-md-6 col-lg-4">
+          <div class="cert-card glass-card text-center">
+            <div class="cert-icon"><i class="bi bi-filetype-js"></i></div>
+            <h5 class="cert-title">JavaScript</h5>
+            <p class="cert-issuer">Cisco / Coursera</p>
+            <span class="cert-badge">Verified</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="cert-card glass-card text-center">
+            <div class="cert-icon"><i class="bi bi-filetype-py"></i></div>
+            <h5 class="cert-title">Python</h5>
+            <p class="cert-issuer">Cisco</p>
+            <span class="cert-badge">Verified</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="cert-card glass-card text-center">
+            <div class="cert-icon"><i class="bi bi-cpu"></i></div>
+            <h5 class="cert-title">Computer Hardware</h5>
+            <p class="cert-issuer">Cisco</p>
+            <span class="cert-badge">Verified</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="cert-card glass-card text-center">
+            <div class="cert-icon"><i class="bi bi-shield-lock"></i></div>
+            <h5 class="cert-title">Cybersecurity</h5>
+            <p class="cert-issuer">Cisco / Coursera</p>
+            <span class="cert-badge">Verified</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="cert-card glass-card text-center">
+            <div class="cert-icon"><i class="bi bi-code-square"></i></div>
+            <h5 class="cert-title">C++</h5>
+            <p class="cert-issuer">Coursera</p>
+            <span class="cert-badge">Verified</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="cert-card glass-card text-center">
+            <div class="cert-icon"><i class="bi bi-diagram-3"></i></div>
+            <h5 class="cert-title">Software Engineering</h5>
+            <p class="cert-issuer">Coursera</p>
+            <span class="cert-badge">Verified</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════════════════════ -->
+  <section id="contact" class="section-padding section-alt">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <span class="section-eyebrow">Let's work together</span>
+        <h2 class="section-title">Start a <span class="accent-text">Project</span></h2>
+      </div>
+
+      <div class="row g-5 justify-content-center">
+
+        <!-- Contact info -->
+        <div class="col-lg-5">
+          <div class="contact-intro">
+            <p class="contact-lead">
+              Have a project in mind? I'm <strong>available now</strong> for freelance work — web apps, APIs, e-commerce,
+              dashboards, or anything full-stack. Let's discuss your needs and get it built.
+            </p>
+          </div>
+
+          <div class="contact-channels d-flex flex-column gap-3 mt-4">
+            <a href="mailto:nouhailachnoui@icloud.com" class="contact-channel-card glass-card">
+              <div class="ch-icon"><i class="bi bi-envelope"></i></div>
+              <div>
+                <p class="ch-label">Email</p>
+                <p class="ch-value">nouhailachnoui@gmail.com</p>
+              </div>
+              <i class="bi bi-arrow-right ch-arrow ms-auto"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/nouhaila-chnoui-7aaaa72b5/" target="_blank" rel="noopener" class="contact-channel-card glass-card">
+              <div class="ch-icon"><i class="bi bi-linkedin"></i></div>
+              <div>
+                <p class="ch-label">LinkedIn</p>
+                <p class="ch-value">nouhaila chnoui</p>
+              </div>
+              <i class="bi bi-arrow-right ch-arrow ms-auto"></i>
+            </a>
+            <a href="https://github.com/NouhailaChnoui" target="_blank" rel="noopener" class="contact-channel-card glass-card">
+              <div class="ch-icon"><i class="bi bi-github"></i></div>
+              <div>
+                <p class="ch-label">GitHub</p>
+                <p class="ch-value">NouhailaChnoui</p>
+              </div>
+              <i class="bi bi-arrow-right ch-arrow ms-auto"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="col-lg-6">
+          <div class="contact-form-wrap glass-card">
+            <h4 class="form-section-title mb-4">Tell me about your project</h4>
+            <div id="contactForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label class="form-label" for="contactName">Your Name</label>
+                    <input type="text" class="form-control custom-input" id="contactName" placeholder="John Doe" />
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label class="form-label" for="contactEmail">Your Email</label>
+                    <input type="email" class="form-control custom-input" id="contactEmail" placeholder="john@example.com" />
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-group">
+                    <label class="form-label" for="contactSubject">Subject</label>
+                    <input type="text" class="form-control custom-input" id="contactSubject" placeholder="Web App / E-commerce / API Project..." />
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-group">
+                    <label class="form-label" for="contactMessage">Message</label>
+                    <textarea class="form-control custom-input" id="contactMessage" rows="5" placeholder="Describe your project: what you need, timeline, budget range..."></textarea>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button type="button" class="btn btn-primary-accent w-100" id="sendMessageBtn">
+                    <i class="bi bi-lightning-charge me-2"></i>Let's Work Together
+                  </button>
+                </div>
+                <div class="col-12" id="formFeedback" style="display:none;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner d-flex flex-column flex-md-row align-items-center justify-content-between gap-4">
+        <div class="footer-brand">
+          <span class="brand-bracket">&lt;</span>NC<span class="brand-bracket">/&gt;</span>
+          <p class="footer-tagline">Building the web, one commit at a time.</p>
+        </div>
+        <div class="footer-socials d-flex gap-3">
+          <a href="https://github.com/NouhailaChnoui" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/nouhaila-chnoui-7aaaa72b5/" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="mailto:nouhailachnoui@gmail.com" class="social-icon" aria-label="Email"><i class="bi bi-envelope"></i></a>
+        </div>
+        <p class="footer-copy">© 2026 Nouhaila Chnoui. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
